@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../xampp/htdocs/maliki-php"
+		},
+		{
+			"path": "../../../Desktop/App-Hypermedias"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "App-Hypermedias"
+	}
+}
