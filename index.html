@@ -2,45 +2,58 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon projet Calculatrice</title>
+    <title>Calculatrice</title>
     <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body>
-  <div class ="calculatrice">
-    <input type="text" id="inputBox" placeholder="0" readonly/>
-    <div>
-    <button class ="Operator">AC</button>
-    <button class ="Operator">DEL</button>
-    <button class ="Operator">%</button>
-    <button class ="OperatorBTN">/</button>
-</div>
-    <div>
-    <button class ="Number">7</button>
-    <button class ="Number">8</button>
-    <button class ="Number">9</button>
-    <button class ="OperatorBTN">*</button>
-    </div>
-    <div>
-    <button class ="Number">4</button>
-    <button class ="Number">5</button>  
-    <button class ="Number">6</button>
-    <button class ="OperatorBTN">-</button>
-    </div>
-    <div>
-    <button class ="Number">1</button>
-    <button class ="Number">2</button>
-    <button class ="Number">3</button>
-    <button class ="OperatorBTN">+</button>
-    </div>
-    <div>
-    <button class ="Number">0</button>
-    <button class="Number">00</button>
-    <button class ="Number">.</button>
-    <button class ="OperatorBTN">=</button>
-    </div>
-</div>
-<script src="assets/js/app.js"></script>
 
+<div class="calculatrice">
+
+    <div class="top-bar">
+        <input type="text" id="inputBox" placeholder="0" readonly>
+        <button id="toggleHistory" class="history-btn">📜</button>
+    </div>
+
+    <div class="history hidden">
+        <h3>Historique</h3>
+        <ul id="historyList"></ul>
+    </div>
+
+    <div>
+        <button class="Operator">AC</button>
+        <button class="Operator">DEL</button>
+        <button class="Operator">%</button>
+        <button class="OperatorBTN">/</button>
+    </div>
+
+    <div>
+        <button class="Number">7</button>
+        <button class="Number">8</button>
+        <button class="Number">9</button>
+        <button class="OperatorBTN">*</button>
+    </div>
+
+    <div>
+        <button class="Number">4</button>
+        <button class="Number">5</button>
+        <button class="Number">6</button>
+        <button class="OperatorBTN">-</button>
+    </div>
+
+    <div>
+        <button class="Number">1</button>
+        <button class="Number">2</button>
+        <button class="Number">3</button>
+        <button class="OperatorBTN">+</button>
+    </div>
+
+    <div>
+        <button class="Number">0</button>
+        <button class="Number">00</button>
+        <button class="Number">.</button>
+        <button class="OperatorBTN">=</button>
+    </div>
+</div>
+<script src="./assets/js/app.js"></script>
 </body>
 </html>
